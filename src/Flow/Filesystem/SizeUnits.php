@@ -8,11 +8,11 @@ use function number_format;
 
 final class SizeUnits
 {
-    public const int GiB_SIZE = 1073741824;
+    public const GiB_SIZE = 1073741824;
 
-    public const int KiB_SIZE = 1024;
+    public const KiB_SIZE = 1024;
 
-    public const int MiB_SIZE = 1048576;
+    public const MiB_SIZE = 1048576;
 
     /**
      * @param positive-int $gb
